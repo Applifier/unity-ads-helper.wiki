@@ -1,5 +1,3 @@
-# Unity Ads Helper: User Guide - Initialization
-
 ![Unity Ads Settings](images/menu-item-banner.png)
 
 The `UnityAdsHelper.Initialize()` method configures and initializes Unity Ads by referencing the settings stored in an instance of [UnityAdsSettings](Assets/UnityAdsHelper/Scripts/UnityAdsSettings.cs), a ScriptableObject. By default, the _UnityAdsSettings_ asset can be found in the _Resources_ directory. You can view the _UnityAdsSettings_ asset in the Inspector by selecting it directly, or by selecting **Edit > Unity Ads Settings** from the Unity Editor menu. Selecting this menu item will create the _UnityAdsSettings_ asset if it does not already exist in your project.

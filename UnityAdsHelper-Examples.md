@@ -1,5 +1,3 @@
-# Unity Ads Helper: Examples
-
 ![Example Assets](images/example-assets-banner.png)
 
 Example assets are located in [Assets/UnityAdsHelper/Examples][1]:

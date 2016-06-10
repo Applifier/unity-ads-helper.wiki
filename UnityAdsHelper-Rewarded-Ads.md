@@ -1,5 +1,3 @@
-# Unity Ads Helper: User Guide - Rewarded Ads
-
 ![Example Rewarded Ad](images/example-rewarded-banner.png)
 
 Since rewarded ads are typically non-skippable, some form of button or prompt should always be used to show a rewarded ad. Doing so presents your users with the choice to opt-in, which can lead to a better user experience while making ad impressions more effective.

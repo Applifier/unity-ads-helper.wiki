@@ -1,5 +1,3 @@
-# Unity Ads Helper
-
 The Unity Ads Helper provides a reusable integration of Unity Ads for Unity projects.
 
 To get started:
@@ -8,7 +6,7 @@ To get started:
 * Import the asset package into your Unity project.
 * Follow the [Getting Started][2] guide to complete your setup.
 
-## Features
+# Features
 
 * JavaScript friendly API.
 * Use of XML comments to support IntelliSense.

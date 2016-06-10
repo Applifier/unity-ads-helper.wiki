@@ -1,5 +1,3 @@
-# Unity Ads Helper: User Guide - Showing Ads
-
 ![Button Example](images/button-example-banner.png)
 
 With the Unity UI system all setup, let's write a script that can be used to show an ad with the UI Button's OnClick UnityEvent, and make the UI Button interactable only when ads are ready.

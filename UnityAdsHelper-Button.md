@@ -1,5 +1,3 @@
-# Unity Ads Helper: User Guide - Button
-
 ![Unity UI Button](images/button-ui-banner.png)
 
 In this section, we'll create and configure a Unity UI Button for use with this example.

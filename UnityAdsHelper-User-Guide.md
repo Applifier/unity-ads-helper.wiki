@@ -1,5 +1,3 @@
-# Unity Ads Helper: User guide
-
 A simple Unity Ads integration can be summed up in just 3 steps:
 
 1. Initialize the Unity Ads SDK.  
