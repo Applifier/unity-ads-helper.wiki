@@ -1,6 +1,6 @@
 * [**Home**](Home)
 * [**Getting Started**](Getting-Started)
-* [**User Guide**](UnityAdsHelper-UserGuide)
+* [**User Guide**](UnityAdsHelper-User-Guide)
   * [**Initialization**](UnityAdsHelper-Initialization)
   * [**UnityAdsButton**](UnityAdsHelper-Button)
   * [**Showing Ads**](UnityAdsHelper-Showing-Ads)
