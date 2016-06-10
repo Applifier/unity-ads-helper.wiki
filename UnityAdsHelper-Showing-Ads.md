@@ -6,7 +6,7 @@ With the Unity UI system all setup, let's write a script that can be used to sho
 
 Defining the `zoneId` as a public variable allows us to easily update it from the Inspector. If a zone ID is not specified, the default zone will be used instead.
 
-> _**Note:** A full list of available zone IDs can be found in the [Unity Ads Admin](http://unityads.unity3d.com/admin) under the Monetization Settings tab of your game profile._
+> _**Note:** A full list of available zone IDs can be found in the [Unity Ads Admin][1] under the Monetization Settings tab of your game profile._
 
 **C# Example – ButtonExample.cs**  
 ```csharp
@@ -158,3 +158,6 @@ Video ads are only shown when running on iOS or Android devices.
 >     AudioListener.pause = UnityAdsHelper.isShowing;
 >     Time.timeScale = UnityAdsHelper.isShowing ? 0f : 1f;
 >     #endif
+
+
+[1]:http://unityads.unity3d.com/admin

@@ -1,6 +1,6 @@
-**Step 1:** Download and import the [UnityAdsHelper.unitypackage](UnityAdsHelper.unitypackage?raw=true) into your Unity project.
+**Step 1:** Download and import the [UnityAdsHelper.unitypackage][1] into your Unity project.
 
-> _**Note:** Unity Ads assets are not included. Please download and import the latest version of the [Unity Ads asset package](https://www.assetstore.unity3d.com/en/#!/content/21027) from the Asset Store._
+> _**Note:** Unity Ads assets are not included. Please download and import the latest version of the [Unity Ads asset package][2] from the Asset Store._
 
 **Step 2:** Set the **Platform** to either **iOS** or **Android**:
 
@@ -24,3 +24,6 @@
 
 #### Developing with JavaScript?
 Move the _UnityAdsHelper_ directory into the _Standard Assets_ directory.
+
+[1]:../tree/master/UnityAdsHelper.unitypackage?raw=true
+[2]:https://www.assetstore.unity3d.com/en/#!/content/21027

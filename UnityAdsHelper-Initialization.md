@@ -1,6 +1,6 @@
 ![Unity Ads Settings](images/menu-item-banner.png)
 
-The `UnityAdsHelper.Initialize()` method configures and initializes Unity Ads by referencing the settings stored in an instance of [UnityAdsSettings](Assets/UnityAdsHelper/Scripts/UnityAdsSettings.cs), a ScriptableObject. By default, the _UnityAdsSettings_ asset can be found in the _Resources_ directory. You can view the _UnityAdsSettings_ asset in the Inspector by selecting it directly, or by selecting **Edit > Unity Ads Settings** from the Unity Editor menu. Selecting this menu item will create the _UnityAdsSettings_ asset if it does not already exist in your project.
+The `UnityAdsHelper.Initialize()` method configures and initializes Unity Ads by referencing the settings stored in an instance of [UnityAdsSettings][1], a ScriptableObject. By default, the _UnityAdsSettings_ asset can be found in the _Resources_ directory. You can view the _UnityAdsSettings_ asset in the Inspector by selecting it directly, or by selecting **Edit > Unity Ads Settings** from the Unity Editor menu. Selecting this menu item will create the _UnityAdsSettings_ asset if it does not already exist in your project.
 
 The option **Enable Test Mode** is enabled by default in UnityAdsSettings. While developing and testing your game, you should always leave Test Mode enabled. The only time it's appropriate to disable Test Mode is in cases where you are attempting to test the functionality of production ad campaigns, instead of just test ad campaigns.
 
@@ -53,3 +53,6 @@ The UnityAdsHelper should only be initialized once within your game, ideally whe
 > For instance, if you've designed your game to delay the showing of ads until after the user has had time to learn the rules of gameplay and progress through a few levels, it may take a few game sessions before they reach a point where they would start seeing ads.
 >
 > In this case, you could hold off on initializing Unity Ads until after they've crossed this threshold. Keep in mind though, Unity Ads does take several seconds to initialize and cache the assets necessary to show an ad. You should therefore allow sufficient time for Unity Ads to finish initializing before attempting to show an ad.
+
+
+[1]:../tree/master/Assets/UnityAdsHelper/Scripts/UnityAdsSettings.cs

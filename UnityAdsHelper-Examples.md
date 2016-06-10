@@ -20,7 +20,7 @@ Example assets are located in [Assets/UnityAdsHelper/Examples][1]:
 These assets are reusable. Feel free to modify them for use in your own project.
 
 
-[1]:../Assets/UnityAdsHelper/Examples/
-[2]:../Assets/UnityAdsHelper/Examples/Scripts/UnityAdsExample.cs
-[3]:../Assets/UnityAdsHelper/Examples/Scripts/ButtonExample.cs
-[4]:../Assets/UnityAdsHelper/Examples/Scripts/ShowAdOnLoad.cs
+[1]:../tree/master/Assets/UnityAdsHelper/Examples/
+[2]:../tree/master/Assets/UnityAdsHelper/Examples/Scripts/UnityAdsExample.cs
+[3]:../tree/master/Assets/UnityAdsHelper/Examples/Scripts/ButtonExample.cs
+[4]:../tree/master/Assets/UnityAdsHelper/Examples/Scripts/ShowAdOnLoad.cs
