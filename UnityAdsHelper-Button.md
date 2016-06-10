@@ -26,7 +26,7 @@ In this section, we'll create and configure a Unity UI Button for use with this 
 1. Enter "Waiting..." into the **Text** field of the the Text component.
 1. Disable the Text component of the GameObject for the time being.
 
-![Example Hierachy](images/example-hierarchy.png)
+![Example Hierarchy](images/example-hierarchy.png)
 ![Example ReadyText](images/example-waitingtext.png)
 
 **Step 4:** Configure the UI Canvas to scale with screen size.
