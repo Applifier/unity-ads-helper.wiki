@@ -12,4 +12,4 @@ In this example, we'll show you how to initialize Unity Ads using the [UnityAdsH
 * [**Rewarded Ads**](UnityAdsHelper-Rewarded-Ads)
 
 
-[1]:../tree/master/Assets/UnityAdsHelper/Scripts/UnityAdsHelper.cs
+[1]:../blob/master/Assets/UnityAdsHelper/Scripts/UnityAdsHelper.cs

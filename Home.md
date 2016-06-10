@@ -41,5 +41,5 @@ To get started:
   * `onFailed` – Called after an ad is closed. Ad failed to show.
 
 
-[1]:../tree/master/UnityAdsHelper.unitypackage?raw=true
+[1]:../blob/master/UnityAdsHelper.unitypackage?raw=true
 [2]:Getting-Started

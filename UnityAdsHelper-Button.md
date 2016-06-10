@@ -37,4 +37,7 @@ In this section, we'll create and configure a Unity UI Button for use with this 
 
 ![Example Canvas Scaler](images/example-canvas-scaler.png)
 
-> _**Note:** Be sure to check out the Unity UI system [Tutorials](http://unity3d.com/learn/tutorials/modules/beginner/ui) and [Docs](http://docs.unity3d.com/Manual/UISystem.html) to learn more._
+> _**Note:** Be sure to check out the Unity UI system [Tutorials][1] and [Docs][2] to learn more._
+
+[1]:http://unity3d.com/learn/tutorials/modules/beginner/ui
+[2]:http://docs.unity3d.com/Manual/UISystem.html

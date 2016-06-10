@@ -25,5 +25,5 @@
 #### Developing with JavaScript?
 Move the _UnityAdsHelper_ directory into the _Standard Assets_ directory.
 
-[1]:../tree/master/UnityAdsHelper.unitypackage?raw=true
+[1]:../blob/master/UnityAdsHelper.unitypackage?raw=true
 [2]:https://www.assetstore.unity3d.com/en/#!/content/21027
